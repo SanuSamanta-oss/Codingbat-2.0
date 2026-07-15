@@ -1,0 +1,81 @@
+<html>
+<head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<link rel="stylesheet" href="docstyle.css" type="text/css">
+
+<title>CodingBat Python Lists</title>
+</head>
+<body>
+
+<!--ISTART-->
+<div style='float:right;'>
+<table><tr><td valign=top style='text-align:right;'>
+<a href=/about.html>about</a> | <a href=/help.html>help</a></td></tr></table>
+</div>
+
+<a href=/><span style='font-size:200%;'>CodingBat</span></a> code practice
+
+<p><span style='font-size:150%;'><a href=code-help-videos.html>Code Help and Videos</a> &gt;</span>
+<!--IEND-->
+
+
+<h2> &nbsp; Python Lists</h2>
+
+<p>This is an introduction to Python lists, as used in the CodingBat <a href=/python>Python practice problems</a>, specifically in the  <a href=/python/List-1>List-1</a> and <a href=/python/List-2>List-2</a> sections.
+
+<p>A Python list can hold any number of things in a linear collection (similar to the "array" in other languages). Use the len() function to check the length of a list and the square bracekts [ ] to access individual elements (in this way, lists work just like strings):
+
+<pre>
+  a = ['hi', 'there', '!']  # a list with 3 elements
+  len(a)       ## 3
+  a[0]         ## 'hi'
+  a[2] = 'ho'  ## Can change an existing element
+</pre>
+
+<p>The .append(value) method on a list adds an element to its end, and the sorted(list) function takes in a list and returns a new list sorted into increasing order:
+
+<pre>
+  a = ['hi', 'there']
+  a.append('aa')  ## use .append() to add elements to the end
+  a.append('bb')
+  ## now a is ['hi', 'there', 'aa', 'bb']
+  b = sorted(a)  # b is ['aa', 'bb', 'hi', 'there'], a is unchanged
+</pre>
+
+
+<h2>Python List Loop</h2>
+
+<p>The easiest way to access elements in a list with a loop:
+
+<pre>
+  a = [1, 2, 3]
+  sum = 0
+  for num in a:  ## iterate num over values 1, 2, 3
+    sum = sum + num
+</pre>
+
+<p>Another way to loop over a list is using the range(n) function witch returns the sequence 0, 1, 2, ... n-1, so <code>for i in range(len(list)):</code> iterates over the index numbers of a list, like this:
+
+<pre>
+  a = ['hi', 'there', 'ok']
+  result = ''
+  for i in range(len(a)):
+    # i will be 0, 1, 2 ... use a[i] to look at each element.
+    # Here we just accumulate the a[i] strings
+    result = result + a[i]
+</pre>
+
+<p>This form of loop gives flexiblity to refer to the element to the left (a[i-1]) or the next element (a[i+1]) within the loop, however be careful not to refer past the end of the list, len(a)-1 is the max allowed index.
+
+<p>Python lists also support the "slice" syntax to refer to subparts of a list -- slices are discussed in
+the <a href=/doc/python-strings.html>Python Strings</a> doc, and work analogously for lists.
+
+<p>Sorting: the easiest way to sort a list is with the sorted(list) function which takes in any collection and returns a new list, sorted into increasing order.
+
+<p>
+<a href=/>CodingBat.com</a> code practice. Copyright 2010 Nick Parlante.
+
+</body>
+</html>
+
+
